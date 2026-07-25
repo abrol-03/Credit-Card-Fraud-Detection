@@ -1,10 +1,26 @@
-# 💳 FraudGuard — Production-Grade Credit Card Fraud Detection
+# 💳 FraudShield AI – Production-Grade Credit Card Fraud Detection System
 
-A complete, industry-quality ML application: clean pipeline, modern PyQt5 dashboard,
-full explainability, batch prediction, and model logging.
+FraudShield AI is a production-ready machine learning application developed to detect fraudulent credit card transactions with high accuracy. The project combines advanced data preprocessing, class imbalance handling using SMOTE, explainable AI through SHAP, and a modern PyQt5 desktop interface for real-time fraud prediction.
+The application supports both single and batch transaction analysis, model evaluation, prediction history logging, and detailed visual analytics. It follows industry-standard machine learning practices, including cross-validation, threshold optimization, and performance evaluation using Precision-Recall AUC, ROC-AUC, F1-score, Precision, and Recall.
+Designed with scalability and usability in mind, FraudShield AI demonstrates how machine learning can be applied to financial fraud detection while providing an intuitive interface for analysts and end users.
 
----
+## ✨ Features
 
+- Production-ready Machine Learning Pipeline
+- Credit Card Fraud Detection
+- SMOTE for Imbalanced Dataset Handling
+- Random Forest & XGBoost Support
+- SHAP Explainable AI
+- Batch Prediction
+- Prediction History Logging
+- Interactive PyQt5 Desktop Dashboard
+- Model Evaluation & Performance Metrics
+- Threshold Optimization
+- Cross Validation
+- CSV Export
+- Feature Importance Visualization
+
+  
 ## 📁 Project Structure
 
 ```
@@ -116,3 +132,16 @@ Typical targets on this dataset:
 - PR-AUC  ≥ 0.80
 - Recall  ≥ 0.85 (catch most real fraud)
 - Precision ≥ 0.70 (keep false alarm rate manageable)
+
+
+  ## 🛠️ Tech Stack
+- Python
+- Scikit-Learn
+- XGBoost
+- Pandas
+- NumPy
+- SHAP
+- Imbalanced-Learn
+- Joblib
+- PyQt5
+- Matplotlib
